@@ -1,0 +1,10 @@
+*
+!*/
+!*.py
+!config/*.json
+!README.md
+!requirements.txt
+!.gitignore
+.venv/
+runs/
+__pycache__/

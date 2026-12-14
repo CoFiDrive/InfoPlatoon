@@ -1,0 +1,1 @@
+{"strategy":"ours","threshold":0.01,"min_interval_s":0.1,"max_interval_s":0.3,"uncertainty_threshold":0.1,"uncertainty_gain":2,"state_scales":[1,1,100],"leader_scales":[1,1,1],"safety_enabled":false}

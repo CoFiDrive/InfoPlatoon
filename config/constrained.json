@@ -1,0 +1,1 @@
+{"seed":7,"leader_mode":"baseline_preview","startup_timeout_s":10,"default_sender":{"period_s":0.1,"max_frequency_hz":10,"delay_s":0.15,"jitter_s":0.02,"loss_probability":0.1,"bandwidth_mbps":1},"senders":{"0":{"bandwidth_mbps":0.5},"2":{"delay_s":0.2,"bandwidth_mbps":0.1},"4":{"bandwidth_mbps":0.5,"burst_steps":[[20,24]]}}}

@@ -1,0 +1,61 @@
+{
+  "position_scale_m": 1.0,
+  "speed_scale_m_s": 1.0,
+  "neighbor_weight": 5.0,
+  "weight_policy": "total",
+  "solver_profile": "strict",
+  "sigma_revision": 0.044721359549995794,
+  "acceleration_budget": 0.005,
+  "steps": 79,
+  "case": "seed50101_nominal_precision_TPF",
+  "controller": "precision",
+  "policy": "precision",
+  "scenario": {
+    "seed": 50101,
+    "family": "deceleration",
+    "initial_state": [
+      [
+        -20.00604237840463,
+        19.983064521958713,
+        156.95789234683153
+      ],
+      [
+        -40.014633292840166,
+        20.016334620804763,
+        257.0677158446658
+      ],
+      [
+        -59.98418702257323,
+        20.015544171598698,
+        268.92564672544006
+      ],
+      [
+        -79.99840314939703,
+        20.015152166358117,
+        234.06521767006726
+      ],
+      [
+        -99.99326652589575,
+        19.989836478323397,
+        244.59668463429506
+      ],
+      [
+        -119.98732649279201,
+        19.986783931674744,
+        242.63202201689674
+      ],
+      [
+        -139.9862811633318,
+        20.018365512924106,
+        197.81503647987094
+      ]
+    ],
+    "delay_factor": 1.0,
+    "loss_probability": 0.1
+  },
+  "channel": "epoch_B1_random",
+  "static_delta": 0.01,
+  "iid_loss": 0.3,
+  "outage_duration": 0,
+  "speed": 20.0
+}
