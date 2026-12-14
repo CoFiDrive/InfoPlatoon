@@ -2,8 +2,6 @@
 
 Python simulation for *Information-Aware Distributed Predictive Control for Heterogeneous Vehicle Platoons over Intermittent V2V Networks*.
 
-The simulator runs seven heterogeneous followers at 0.1 s intervals with a 20-step prediction horizon. It uses EKF feedback, prediction error bounds, information-aware neighbor weights, terminal certificates and persistent plan recovery.
-
 ## Run one episode
 
 Tested with Python 3.11 on Linux. Run from the repository root and choose a new output directory for each episode.
@@ -31,6 +29,3 @@ The default runs 79 steps with TPF, precision weighting, the combined scenario a
 - `online.py` coordinates terminal references. `tightened.py` implements local constraints.
 - `certificate.py`, `execution.py` and `persistent_plan_manager.py` validate and recover plans.
 
-## Attribution
-
-The vehicle model, parameter values and platoon topology conventions build on Yang Zheng, Shengbo Eben Li, Keqiang Li, Francesco Borrelli and J. Karl Hedrick, “Distributed Model Predictive Control for Heterogeneous Vehicle Platoons Under Unidirectional Topologies,” IEEE Transactions on Control Systems Technology, 25(3), 899–910, 2017. Vehicle parameters in `config/vehicles.json` were converted from the accompanying MATLAB project's `PlatoonParameter.mat`.
